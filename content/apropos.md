@@ -1,10 +1,4 @@
 # À propos
 
-```{image} ./img/ma_photo.png
-:alt: Photo de profil
-:class: bg-primary mb-1
-:width: 200px
-:align: left
-```
-\
-Je suis étudiant(e) en bachelor en **[nom du programme]** à l'**UNIL**, avec un intérêt particulier pour **[domaine principal / spécialisation]**.
+
+Je suis **Bruno Toni Gonteri**, étudiant en troisième année de bachelor en **Faculté des Géosciences et de l'Environnement** à l'**UNIL**, avec un intérêt particulier pour **la géographie humaine**, **sociale** et **culturelle**. 
