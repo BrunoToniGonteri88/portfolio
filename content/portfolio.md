@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. GEOECON-2, analyser des interactions entre acteurs
+2. GEOINFII-10, tenir de échéances
+3. GESTSOCIFLU-2, penser systémiquememt, interdisciplinairement et de manière critique
+4. GEOSOCIOCULT-5, développer une problématique
+5. DURAMODEVIE-6, traduction de notions générales en recommandations spécifiques
 
 ---
 
